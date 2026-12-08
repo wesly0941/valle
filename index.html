@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Editorial Urbana: Los Próceres y El Valle — Caracas</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Instrument Serif (títulos editoriales) y Plus Jakarta Sans (cuerpo limpio) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        crema: {
+                            50: '#fbf9f5',
+                            100: '#f7f4ed',
+                            200: '#ede6d8',
+                            300: '#dfd4be',
+                        },
+                        tinta: {
+                            900: '#18181b',
+                            800: '#27272a',
+                            700: '#3f3f46',
+                            600: '#52525b',
+                        },
+                        terracota: {
+                            600: '#c85a32',
+                            700: '#a84623',
+                            100: '#faece6',
+                        },
+                        bosque: {
+                            800: '#1b4332',
+                            700: '#2d6a4f',
+                            100: '#e6f0ec',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #f7f4ed;
+            color: #18181b;
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Textura sutil de papel editorial */
+        .paper-grid {
+            background-image: radial-gradient(rgba(24, 24, 27, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .editorial-card {
+            background-color: #fbf9f5;
+            border: 1px solid #dfd4be;
+            box-shadow: 0 10px 30px -12px rgba(24, 24, 27, 0.08);
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            height: 5px;
+        }
+        .hide-scrollbar::-webkit-scrollbar-track {
+            background: #ede6d8;
+            border-radius: 999px;
+        }
+        .hide-scrollbar::-webkit-scrollbar-thumb {
+            background: #c85a32;
+            border-radius: 999px;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-station {
+            animation: fadeUp 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="paper-grid antialiased selection:bg-terracota-600 selection:text-crema-50">
+
+    <!-- ===================================================================== -->
+    <!-- PANTALLA DE INICIO EDITORIAL (PORTADA DE REVISTA URBANA)              -->
+    <!-- ===================================================================== -->
+    <section id="hero-view" class="min-h-screen flex flex-col justify-between max-w-6xl mx-auto px-4 sm:px-8 py-6 sm:py-10">
+        <!-- Cabecera de edición -->
+        <header class="flex flex-wrap items-center justify-between gap-3 border-b border-tinta-900/15 pb-4">
+            <div class="flex items-center gap-3">
+                <span class="px-2.5 py-1 rounded bg-bosque-800 text-crema-50 text-xs font-bold tracking-widest uppercase">
+                    Edición Urbana N.º 04
+                </span>
+                <span class="text-xs sm:text-sm font-medium text-tinta-600">
+                    Caracas • Cronograma de Campo
+                </span>
+            </div>
+            <div class="text-xs sm:text-sm font-semibold text-terracota-700">
+                08:30 AM – 01:15 PM • 6 Estaciones
+            </div>
+        </header>
+
+        <!-- Cuerpo principal de portada -->
+        <div class="my-auto py-8 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-terracota-100 border border-terracota-600/25 text-terracota-700 text-xs font-bold uppercase tracking-wider">
+                    <span>Itinerario Guiado</span>
+                    <span>•</span>
+                    <span>El Valle &amp; Los Próceres</span>
+                </div>
+
+                <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl text-tinta-900 leading-[0.98] tracking-tight">
+                    Crónica a pie por <span class="italic text-terracota-600">El Valle</span> y el <span class="text-bosque-800 underline decoration-terracota-600/40 decoration-2 underline-offset-8">Paseo de los Próceres</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-tinta-700 leading-relaxed max-w-2xl">
+                    Una guía de campo con cronograma hora a hora para recorrer la memoria popular y comercial de El Valle, la monumentalidad cívica de Los Próceres, el enlace universitario de Las Tres Gracias y el cierre deportivo en La Rinconada.
+                </p>
+
+                <!-- Resumen de ruta en fila limpia -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-2 border-t border-tinta-900/10 max-w-xl">
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-tinta-600">Hora de inicio</span>
+                        <span class="text-lg sm:text-xl font-extrabold text-tinta-900">08:30 AM</span>
+                    </div>
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-tinta-600">Estaciones</span>
+                        <span class="text-lg sm:text-xl font-extrabold text-terracota-600">6 Puntos</span>
+                    </div>
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-tinta-600">Trayecto</span>
+                        <span class="text-lg sm:text-xl font-extrabold text-bosque-800">4h 45m</span>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-wrap items-center gap-4">
+                    <button id="start-tour-btn" type="button"
+                        class="inline-flex items-center gap-3 px-7 py-4 rounded-xl bg-terracota-600 hover:bg-terracota-700 text-crema-50 font-bold text-sm sm:text-base shadow-md transition transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer">
+                        <span>Iniciar recorrido</span>
+                        <span aria-hidden="true">→</span>
+                    </button>
+                    <span class="text-xs text-tinta-600">
+                        Incluye cronograma, notas históricas y plano de ruta.
+                    </span>
+                </div>
+            </div>
+
+            <!-- Columna derecha: Índice visual de horas de la guía -->
+            <div class="lg:col-span-5">
+                <div class="editorial-card rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div class="flex items-center justify-between border-b border-crema-300 pb-3">
+                        <h2 class="font-serif text-2xl text-tinta-900">Hoja de Ruta del Día</h2>
+                        <span class="text-xs font-bold uppercase tracking-wider text-bosque-800 bg-bosque-100 px-2.5 py-1 rounded">
+                            Cronograma
+                        </span>
+                    </div>
+                    <ol id="hero-schedule-preview" class="space-y-2.5 text-sm">
+                        <!-- Generado por JS desde los datos del itinerario -->
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pie de portada -->
+        <footer class="border-t border-tinta-900/15 pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-tinta-600">
+            <span>Parroquia El Valle • Sistema de la Nacionalidad • La Rinconada</span>
+            <span>Guía interactiva en español</span>
+        </footer>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- VISTA PRINCIPAL DE LA GUÍA INTERACTIVA                                -->
+    <!-- ===================================================================== -->
+    <div id="guide-view" class="hidden min-h-screen flex flex-col">
+
+        <!-- Barra superior fija con línea de tiempo horizontal interactiva -->
+        <header class="sticky top-0 z-30 bg-crema-100/95 backdrop-blur-md border-b border-crema-300">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <button id="back-to-hero-btn" type="button"
+                            class="px-3 py-1.5 rounded-lg border border-crema-300 bg-crema-50 hover:bg-crema-200 text-xs font-bold text-tinta-800 transition cursor-pointer">
+                            ← Portada
+                        </button>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-terracota-600">
+                                Guía de Campo
+                            </span>
+                            <h1 class="font-serif text-xl sm:text-2xl text-tinta-900 leading-none">
+                                Los Próceres y El Valle
+                            </h1>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2 sm:gap-3">
+                        <div class="px-3 py-1.5 rounded-lg bg-bosque-100 border border-bosque-800/20 text-xs font-bold text-bosque-800">
+                            Hora programada: <span id="top-clock" class="text-terracota-700">08:30 AM</span>
+                        </div>
+                        <button id="jump-summary-btn" type="button"
+                            class="px-3 py-1.5 rounded-lg border border-crema-300 bg-crema-50 hover:bg-crema-200 text-xs font-bold text-tinta-800 transition cursor-pointer">
+                            Ver cierre
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Línea de tiempo horizontal interactiva para saltar a cada estación -->
+                <nav aria-label="Línea de tiempo del recorrido" class="relative">
+                    <div id="timeline-track" class="flex items-stretch gap-2 overflow-x-auto hide-scrollbar pb-1.5">
+                        <!-- Botones de estaciones generados por JS -->
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Contenido principal: Panel de Estación + Diagrama Estilo Plano de Metro/Tranvía -->
+        <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex-grow">
+
+            <!-- Panel de Estación Activa + Plano de Ruta -->
+            <div id="station-workspace" class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+
+                <!-- Panel principal de estación (7 columnas) -->
+                <section id="station-panel" class="lg:col-span-7 editorial-card rounded-2xl overflow-hidden animate-station">
+                    <!-- Contenido de la estación renderizado por JS -->
+                </section>
+
+                <!-- Diagrama de ruta estilo plano de metro/tranvía (5 columnas) -->
+                <aside class="lg:col-span-5 editorial-card rounded-2xl p-5 sm:p-6 lg:sticky lg:top-36 space-y-4">
+                    <div class="flex items-center justify-between border-b border-crema-300 pb-3">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-bosque-800">
+                                Diagrama de Línea • Ruta Sur
+                            </span>
+                            <h2 class="font-serif text-2xl text-tinta-900">
+                                Plano de Estaciones
+                            </h2>
+                        </div>
+                        <span class="px-2.5 py-1 rounded bg-crema-200 text-tinta-800 text-[11px] font-bold">
+                            Clic para saltar
+                        </span>
+                    </div>
+
+                    <!-- Esquema SVG estilo plano de metro/tranvía -->
+                    <div class="bg-crema-50 border border-crema-300 rounded-xl p-3">
+                        <svg id="transit-map-svg" viewBox="0 0 420 430" class="w-full h-auto select-none" role="img" aria-label="Diagrama estilo plano de metro y tranvía del recorrido por El Valle y Los Próceres">
+                            <!-- Franjas de sectores urbanos de fondo -->
+                            <rect x="20" y="18" width="380" height="175" rx="10" fill="#e6f0ec" fill-opacity="0.55" />
+                            <text x="34" y="38" fill="#1b4332" font-size="10" font-weight="800" letter-spacing="1.2">SECTOR EL VALLE (CASCO Y CALLE REAL)</text>
+
+                            <rect x="20" y="203" width="380" height="120" rx="10" fill="#faece6" fill-opacity="0.65" />
+                            <text x="34" y="223" fill="#a84623" font-size="10" font-weight="800" letter-spacing="1.2">EJE LOS PRÓCERES Y TRES GRACIAS</text>
+
+                            <rect x="20" y="333" width="380" height="78" rx="10" fill="#ede6d8" fill-opacity="0.7" />
+                            <text x="34" y="353" fill="#3f3f46" font-size="10" font-weight="800" letter-spacing="1.2">CORREDOR SUR • LA RINCONADA</text>
+
+                            <!-- Línea base estilo plano de tranvía/metro -->
+                            <path d="M 92,76 L 315,76 L 315,152 L 115,252 L 305,252 L 210,382"
+                                  fill="none" stroke="#c7bba5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+                            <!-- Línea activa recorrida en terracota/bosque -->
+                            <path id="transit-active-path" d="M 92,76"
+                                  fill="none" stroke="#c85a32" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+                            <!-- Nodos de estaciones generados por JS -->
+                            <g id="transit-stations-layer"></g>
+                        </svg>
+                    </div>
+
+                    <!-- Leyenda y nota de traslado -->
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-tinta-700 pt-1">
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-3 h-3 rounded-full bg-terracota-600 ring-2 ring-terracota-600/30 inline-block"></span>
+                            Estación actual
+                        </span>
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-3 h-3 rounded-full bg-bosque-800 inline-block"></span>
+                            Tramo visitado
+                        </span>
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-3 h-3 rounded-full bg-crema-50 border-2 border-tinta-700 inline-block"></span>
+                            Por recorrer
+                        </span>
+                    </div>
+
+                    <div id="transit-leg-box" class="p-3.5 rounded-xl bg-crema-200/75 border border-crema-300 text-xs text-tinta-800 leading-relaxed">
+                        <!-- Detalle del tramo renderizado por JS -->
+                    </div>
+                </aside>
+            </div>
+
+            <!-- =============================================================== -->
+            <!-- PANTALLA DE CIERRE DEL ITINERARIO                               -->
+            <!-- =============================================================== -->
+            <section id="closing-view" class="hidden max-w-4xl mx-auto editorial-card rounded-2xl p-6 sm:p-10 animate-station space-y-6">
+                <div class="border-b border-crema-300 pb-5 flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <span class="px-3 py-1 rounded bg-bosque-100 text-bosque-800 text-xs font-bold uppercase tracking-wider">
+                            Itinerario Completado • 01:15 PM
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-5xl text-tinta-900 mt-2">
+                            Cierre del Recorrido: Los Próceres y El Valle
+                        </h2>
+                    </div>
+                    <div class="text-right">
+                        <span class="block text-xs font-bold uppercase text-tinta-600">Duración total</span>
+                        <span class="text-2xl font-extrabold text-terracota-600">4h 45m</span>
+                    </div>
+                </div>
+
+                <p class="text-sm sm:text-base text-tinta-700 leading-relaxed">
+                    Has completado el cronograma propuesto desde el corazón histórico y comercial de El Valle hasta la monumentalidad de Los Próceres, el enlace de Las Tres Gracias y la llegada al complejo de La Rinconada.
+                </p>
+
+                <!-- Resumen cronológico de todas las estaciones -->
+                <div class="divide-y divide-crema-300 border border-crema-300 rounded-xl bg-crema-50">
+                    <div id="closing-schedule-list">
+                        <!-- Generado por JS -->
+                    </div>
+                </div>
+
+                <!-- Notas finales de cierre -->
+                <div class="p-4 rounded-xl bg-bosque-100/80 border border-bosque-800/20 text-xs sm:text-sm text-bosque-800">
+                    <strong>Sugerencia de cierre:</strong> En las inmediaciones de La Rinconada puedes enlazar con la Línea 3 del Metro de Caracas o planificar tu regreso según el horario de eventos o actividades en el sector.
+                </div>
+
+                <div class="pt-2 flex flex-wrap items-center justify-between gap-3">
+                    <button id="back-to-last-station-btn" type="button"
+                        class="px-4 py-3 rounded-xl border border-crema-300 bg-crema-50 hover:bg-crema-200 text-xs sm:text-sm font-bold text-tinta-800 transition cursor-pointer">
+                        ← Volver a la última estación
+                    </button>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <button id="restart-from-first-btn" type="button"
+                            class="px-5 py-3 rounded-xl bg-terracota-600 hover:bg-terracota-700 text-crema-50 text-xs sm:text-sm font-bold transition cursor-pointer">
+                            Reiniciar desde las 08:30 AM
+                        </button>
+                        <button id="closing-to-hero-btn" type="button"
+                            class="px-4 py-3 rounded-xl border border-crema-300 bg-crema-200 hover:bg-crema-300 text-xs sm:text-sm font-bold text-tinta-900 transition cursor-pointer">
+                            Ir a la portada
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LÓGICA DE NAVEGACIÓN, CRONOGRAMA Y PLANO DE RUTA                      -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * Catálogo de las 6 estaciones del recorrido por El Valle y Los Próceres.
+         * Cada estación incluye hora del cronograma, reseña histórica, identidad local,
+         * datos clave, información de traslado y coordenadas en el plano SVG.
+         */
+        const itineraryStops = [
+            {
+                id: 1,
+                time: "08:30 AM",
+                duration: "45 min",
+                shortTitle: "Plaza Bolívar de El Valle",
+                title: "Plaza Bolívar de El Valle / Casco del Valle",
+                sector: "Parroquia El Valle • Núcleo Fundacional",
+                legToNext: "Caminata de unos 8–10 minutos hacia la Calle Real y el eje comercial tradicional de El Valle.",
+                mapPos: { x: 92, y: 76, labelX: 92, labelY: 54, anchor: "middle" },
+                historicalReview: "El Valle fue durante siglos una parroquia foránea agrícola al sur de Caracas, ligada a haciendas de caña de azúcar y al abastecimiento de la ciudad. Su plaza central articula la memoria del antiguo pueblo y la iglesia parroquial de Nuestra Señora de la Encarnación, punto de referencia cívico y religioso de generaciones de vecinos.",
+                localIdentity: "A primera hora de la mañana se percibe el pulso cotidiano del barrio: vecinos que caminan hacia sus labores, comerciantes que abren puertas y espacios sombreados donde se conserva el carácter de comunidad tradicional dentro de la gran ciudad.",
+                keyFacts: [
+                    { label: "Hora de llegada", value: "08:30 AM" },
+                    { label: "Rol urbano", value: "Corazón cívico del casco" },
+                    { label: "Ambiente", value: "Vecinal y tradicional" }
+                ],
+                highlights: [
+                    "Relación directa entre la plaza central y la iglesia parroquial de El Valle.",
+                    "Escala urbana de pueblo tradicional en contraste con las laderas urbanizadas.",
+                    "Punto ideal para comenzar el recorrido con luz suave de la mañana."
+                ]
+            },
+            {
+                id: 2,
+                time: "09:15 AM",
+                duration: "60 min",
+                shortTitle: "Calle Real y Comercio",
+                title: "Calle Real y Mercado / Comercio Tradicional de El Valle",
+                sector: "Parroquia El Valle • Eje Comercial Popular",
+                legToNext: "Avance hacia el norte por el corredor de El Valle en dirección al sistema monumental del Paseo de los Próceres.",
+                mapPos: { x: 315, y: 76, labelX: 315, labelY: 54, anchor: "middle" },
+                historicalReview: "La Calle Real y las áreas de comercio tradicional de El Valle crecieron como arterias de intercambio diario para las familias del sector y zonas vecinas. A lo largo de sus cuadras conviven pequeños comercios, puestos populares, panaderías, locales de servicios y abastecimiento que sostienen la economía de proximidad de la parroquia.",
+                localIdentity: "Aquí se experimenta la vitalidad popular caraqueña: pregones, aromas de café y comida criolla, movimiento peatonal constante y una cultura de calle abierta y cercana.",
+                keyFacts: [
+                    { label: "Hora de llegada", value: "09:15 AM" },
+                    { label: "Dinámica", value: "Comercio de proximidad" },
+                    { label: "Rasgo cultural", value: "Vida de calle y abasto local" }
+                ],
+                highlights: [
+                    "Variedad de comercios tradicionales y abastecimiento cotidiano.",
+                    "Intenso intercambio peatonal que refleja la identidad trabajadora de El Valle.",
+                    "Transición urbana entre el casco histórico y las avenidas de conexión norte."
+                ]
+            },
+            {
+                id: 3,
+                time: "10:15 AM",
+                duration: "60 min",
+                shortTitle: "Escalinatas y Espejos",
+                title: "Paseo de los Próceres — Escalinatas y Espejos de Agua",
+                sector: "Sistema Urbano de la Nacionalidad",
+                legToNext: "Recorrido a lo largo del eje ceremonial hasta el Monumento a los Próceres y la Avenida de los Ilustres.",
+                mapPos: { x: 315, y: 152, labelX: 315, labelY: 176, anchor: "middle" },
+                historicalReview: "Inaugurado en la década de 1950 como parte del Sistema de la Nacionalidad proyectado bajo la dirección del arquitecto Luis Malaussena, el Paseo de los Próceres fue concebido para exaltar la historia independentista mediante una gran perspectiva axial, escalinatas, fuentes y espejos de agua.",
+                localIdentity: "Más allá de su escala monumental, el paseo es un espacio abierto muy apropiado por caraqueños para caminar, entrenar, conversar y disfrutar de un respiro amplio a cielo abierto.",
+                keyFacts: [
+                    { label: "Hora de llegada", value: "10:15 AM" },
+                    { label: "Década clave", value: "Años 1950" },
+                    { label: "Elemento icónico", value: "Espejos de agua y escalinatas" }
+                ],
+                highlights: [
+                    "Perspectiva monumental simétrica con fuentes y espejos de agua.",
+                    "Escalinatas y terrazas que ordenan el tránsito peatonal del bulevar.",
+                    "Espacio cívico y recreativo de gran amplitud visual."
+                ]
+            },
+            {
+                id: 4,
+                time: "11:15 AM",
+                duration: "60 min",
+                shortTitle: "Monumento e Ilustres",
+                title: "Monumento a los Próceres y Avenida de los Ilustres",
+                sector: "Eje Monumental • Memoria Cívica",
+                legToNext: "Desplazamiento hacia el tramo norte enlazando con la Plaza de las Tres Gracias y el entorno universitario.",
+                mapPos: { x: 115, y: 252, labelX: 115, labelY: 276, anchor: "middle" },
+                historicalReview: "Los grandes monolitos conmemorativos y el eje de la Avenida de los Ilustres reúnen homenajes escultóricos y relieves dedicados a figuras y gestas de la historia venezolana. Su diseño busca dar solemnidad y lectura cívica al recorrido urbano.",
+                localIdentity: "Representa el encuentro entre la historia oficial de la independencia y la cotidianidad de quienes transitan el corredor a diario entre el sur y el centro-este de Caracas.",
+                keyFacts: [
+                    { label: "Hora de llegada", value: "11:15 AM" },
+                    { label: "Lenguaje", value: "Escultura y monumentalidad" },
+                    { label: "Conexión", value: "Avenida de los Ilustres" }
+                ],
+                highlights: [
+                    "Monolitos y conjuntos escultóricos conmemorativos a lo largo del eje.",
+                    "Amplias calzadas y aceras que conectan hitos históricos y viales.",
+                    "Lectura clara del trazado ceremonial de la ciudad moderna."
+                ]
+            },
+            {
+                id: 5,
+                time: "12:15 PM",
+                duration: "60 min",
+                shortTitle: "Plaza de las Tres Gracias",
+                title: "Plaza de las Tres Gracias / Acceso a la Ciudad Universitaria y Valle",
+                sector: "Enlace Universitario y Cultural",
+                legToNext: "Trayecto hacia el sur por el corredor de El Valle hasta el cierre en La Rinconada y el Poliedro de Caracas.",
+                mapPos: { x: 305, y: 252, labelX: 305, labelY: 276, anchor: "middle" },
+                historicalReview: "La Plaza de las Tres Gracias funciona como bisagra urbana entre la zona universitaria de la Ciudad Universitaria de Caracas (Patrimonio Cultural de la Humanidad), Los Próceres y los accesos hacia El Valle. Su fuente y entorno ajardinado marcan un cruce emblemático de la ciudad.",
+                localIdentity: "Es un punto de confluencia donde coinciden estudiantes, transeúntes y viajeros, simbolizando el vínculo entre la vida académica, cultural y barrial del sur capitalino.",
+                keyFacts: [
+                    { label: "Hora de llegada", value: "12:15 PM" },
+                    { label: "Función", value: "Bisagra urbana y cultural" },
+                    { label: "Entorno", value: "Vínculo universitario y sur" }
+                ],
+                highlights: [
+                    "Fuente ornamental y espacios abiertos en un cruce clave de Caracas.",
+                    "Conexión visual y peatonal hacia el ámbito universitario y hacia El Valle.",
+                    "Punto de transición hacia el tramo final del cronograma."
+                ]
+            },
+            {
+                id: 6,
+                time: "01:15 PM",
+                duration: "Cierre",
+                shortTitle: "La Rinconada / Poliedro",
+                title: "Cierre en La Rinconada / Poliedro de Caracas",
+                sector: "Extremo Sur • Complejo Deportivo y de Eventos",
+                legToNext: "Fin del itinerario programado. Desde aquí puedes consultar la pantalla de cierre o reiniciar el recorrido.",
+                mapPos: { x: 210, y: 382, labelX: 210, labelY: 403, anchor: "middle" },
+                historicalReview: "En el extremo sur de la parroquia El Valle se consolidó el complejo de La Rinconada, encabezado por el Poliedro de Caracas (inaugurado en 1974 con su célebre cúpula geodésica) junto a infraestructuras deportivas y de espectáculos que proyectaron el sector hacia eventos de escala nacional e internacional.",
+                localIdentity: "Cerrar aquí permite contrastar la memoria histórica del casco y la sobriedad cívica de Los Próceres con la arquitectura de gran formato y la vocación deportiva y cultural del sur de Caracas.",
+                keyFacts: [
+                    { label: "Hora de cierre", value: "01:15 PM" },
+                    { label: "Hito destacado", value: "Cúpula del Poliedro (1974)" },
+                    { label: "Estado", value: "Estación final del recorrido" }
+                ],
+                highlights: [
+                    "Silueta geométrica de la cúpula geodésica en el extremo sur de El Valle.",
+                    "Espacio de cierre amplio para descansar y revisar el itinerario cumplido.",
+                    "Acceso directo a transporte metropolitano y vías del sur."
+                ]
+            }
+        ];
+
+        // Estado actual de navegación (0 a 5)
+        let currentStopIndex = 0;
+
+        /**
+         * Inicializa la aplicación al cargar el DOM:
+         * puebla la hoja de ruta en portada y conecta los botones principales.
+         */
+        document.addEventListener("DOMContentLoaded", () => {
+            renderHeroSchedulePreview();
+            bindEvents();
+        });
+
+        /**
+         * Registra los eventos de los botones de navegación.
+         */
+        function bindEvents() {
+            document.getElementById("start-tour-btn").addEventListener("click", openGuideView);
+            document.getElementById("back-to-hero-btn").addEventListener("click", openHeroView);
+            document.getElementById("closing-to-hero-btn").addEventListener("click", openHeroView);
+            document.getElementById("jump-summary-btn").addEventListener("click", openClosingView);
+            document.getElementById("back-to-last-station-btn").addEventListener("click", () => {
+                openGuideView();
+                selectStop(itineraryStops.length - 1);
+            });
+            document.getElementById("restart-from-first-btn").addEventListener("click", () => {
+                openGuideView();
+                selectStop(0);
+            });
+        }
+
+        /**
+         * Renderiza la lista de horarios en la tarjeta de portada.
+         */
+        function renderHeroSchedulePreview() {
+            const listEl = document.getElementById("hero-schedule-preview");
+            listEl.innerHTML = itineraryStops.map((stop, idx) => `
+                <li>
+                    <button type="button" data-jump-index="${idx}"
+                        class="w-full flex items-center justify-between gap-3 px-3 py-2 rounded-lg bg-crema-100 hover:bg-crema-200 border border-crema-300/80 text-left transition cursor-pointer">
+                        <span class="font-bold text-xs text-terracota-700 shrink-0">${stop.time}</span>
+                        <span class="text-tinta-800 font-medium truncate">${stop.shortTitle}</span>
+                        <span class="text-tinta-600 text-xs shrink-0">0${stop.id}</span>
+                    </button>
+                </li>
+            `).join("");
+
+            listEl.querySelectorAll("[data-jump-index]").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const idx = Number(btn.getAttribute("data-jump-index"));
+                    openGuideView();
+                    selectStop(idx);
+                });
+            });
+        }
+
+        /**
+         * Muestra la vista de guía interactiva y oculta la portada.
+         */
+        function openGuideView() {
+            document.getElementById("hero-view").classList.add("hidden");
+            document.getElementById("guide-view").classList.remove("hidden");
+            selectStop(currentStopIndex);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        /**
+         * Muestra la portada editorial y oculta la guía.
+         */
+        function openHeroView() {
+            document.getElementById("guide-view").classList.add("hidden");
+            document.getElementById("hero-view").classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        /**
+         * Muestra la pantalla de cierre del itinerario.
+         */
+        function openClosingView() {
+            document.getElementById("hero-view").classList.add("hidden");
+            document.getElementById("guide-view").classList.remove("hidden");
+            document.getElementById("station-workspace").classList.add("hidden");
+            const closingEl = document.getElementById("closing-view");
+            closingEl.classList.remove("hidden");
+
+            document.getElementById("top-clock").textContent = "01:15 PM (Cierre)";
+
+            const listContainer = document.getElementById("closing-schedule-list");
+            listContainer.innerHTML = itineraryStops.map((stop, idx) => `
+                <div class="p-3.5 sm:px-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="flex items-start sm:items-center gap-3">
+                        <span class="px-2.5 py-1 rounded bg-terracota-100 text-terracota-700 text-xs font-extrabold shrink-0">
+                            ${stop.time}
+                        </span>
+                        <div>
+                            <p class="font-bold text-sm text-tinta-900">${stop.id}. ${stop.title}</p>
+                            <p class="text-xs text-tinta-600">${stop.sector}</p>
+                        </div>
+                    </div>
+                    <button type="button" data-review-index="${idx}"
+                        class="self-start sm:self-center text-xs font-bold text-bosque-800 hover:text-terracota-600 underline underline-offset-4 cursor-pointer">
+                        Revisar ficha
+                    </button>
+                </div>
+            `).join("");
+
+            listContainer.querySelectorAll("[data-review-index]").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const idx = Number(btn.getAttribute("data-review-index"));
+                    selectStop(idx);
+                });
+            });
+
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        /**
+         * Selecciona una estación del itinerario, actualiza cronograma, ficha y plano SVG.
+         */
+        function selectStop(index) {
+            if (index < 0 || index >= itineraryStops.length) return;
+            currentStopIndex = index;
+
+            document.getElementById("closing-view").classList.add("hidden");
+            document.getElementById("station-workspace").classList.remove("hidden");
+
+            const stop = itineraryStops[index];
+            document.getElementById("top-clock").textContent = stop.time;
+
+            renderTimeline();
+            renderStationPanel(stop, index);
+            renderTransitMap(index);
+            renderTransitLegBox(stop, index);
+
+            const activeTab = document.getElementById(`timeline-btn-${index}`);
+            if (activeTab) {
+                activeTab.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+            }
+        }
+
+        /**
+         * Renderiza la línea de tiempo horizontal interactiva.
+         */
+        function renderTimeline() {
+            const track = document.getElementById("timeline-track");
+            track.innerHTML = itineraryStops.map((stop, idx) => {
+                const isCurrent = idx === currentStopIndex;
+                const isVisited = idx < currentStopIndex;
+
+                let btnStyle = "bg-crema-50 border-crema-300 text-tinta-700 hover:border-terracota-600/60";
+                let timeStyle = "text-tinta-600";
+                let badgeStyle = "bg-crema-200 text-tinta-800";
+
+                if (isCurrent) {
+                    btnStyle = "bg-terracota-600 border-terracota-700 text-crema-50 shadow-sm";
+                    timeStyle = "text-crema-100";
+                    badgeStyle = "bg-crema-50 text-terracota-700 font-extrabold";
+                } else if (isVisited) {
+                    btnStyle = "bg-bosque-100 border-bosque-800/30 text-bosque-800";
+                    timeStyle = "text-bosque-700";
+                    badgeStyle = "bg-bosque-800 text-crema-50 font-bold";
+                }
+
+                return `
+                    <button id="timeline-btn-${idx}" type="button" data-step-index="${idx}"
+                        class="flex items-center gap-2.5 px-3.5 py-2 rounded-xl border text-left shrink-0 transition cursor-pointer ${btnStyle}">
+                        <span class="w-6 h-6 rounded-md text-xs flex items-center justify-center shrink-0 ${badgeStyle}">
+                            ${stop.id}
+                        </span>
+                        <div>
+                            <span class="block text-[10px] font-extrabold uppercase tracking-wider ${timeStyle}">
+                                ${stop.time}
+                            </span>
+                            <span class="block text-xs font-bold whitespace-nowrap">
+                                ${stop.shortTitle}
+                            </span>
+                        </div>
+                    </button>
+                `;
+            }).join("");
+
+            track.querySelectorAll("[data-step-index]").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    selectStop(Number(btn.getAttribute("data-step-index")));
+                });
+            });
+        }
+
+        /**
+         * Renderiza el panel principal de la estación seleccionada.
+         */
+        function renderStationPanel(stop, index) {
+            const panel = document.getElementById("station-panel");
+            panel.classList.remove("animate-station");
+            void panel.offsetWidth;
+            panel.classList.add("animate-station");
+
+            const isFirst = index === 0;
+            const isLast = index === itineraryStops.length - 1;
+
+            const factsHTML = stop.keyFacts.map((fact) => `
+                <div class="p-3 rounded-xl bg-crema-100 border border-crema-300">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-tinta-600">${fact.label}</span>
+                    <span class="block text-sm font-extrabold text-tinta-900 mt-0.5">${fact.value}</span>
+                </div>
+            `).join("");
+
+            const highlightsHTML = stop.highlights.map((item) => `
+                <li class="flex items-start gap-2.5 text-sm text-tinta-800">
+                    <span class="w-2 h-2 rounded-full bg-terracota-600 mt-1.5 shrink-0"></span>
+                    <span>${item}</span>
+                </li>
+            `).join("");
+
+            panel.innerHTML = `
+                <!-- Franja superior de hora y numeración -->
+                <div class="px-5 sm:px-7 py-4 bg-crema-200/70 border-b border-crema-300 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <span class="px-2.5 py-1 rounded bg-tinta-900 text-crema-50 text-xs font-bold">
+                            Estación 0${stop.id} / 0${itineraryStops.length}
+                        </span>
+                        <span class="px-2.5 py-1 rounded bg-terracota-600 text-crema-50 text-xs font-extrabold">
+                            ${stop.time}
+                        </span>
+                    </div>
+                    <span class="text-xs font-semibold text-bosque-800">
+                        ${stop.sector}
+                    </span>
+                </div>
+
+                <!-- Cuerpo editorial de la estación -->
+                <div class="p-5 sm:p-7 space-y-6">
+                    <div>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-tinta-900 leading-tight">
+                            ${stop.title}
+                        </h2>
+                    </div>
+
+                    <!-- Datos clave en tarjetas sobrias -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        ${factsHTML}
+                    </div>
+
+                    <!-- Reseña histórica -->
+                    <div class="space-y-2">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-terracota-700 border-b border-crema-300 pb-1.5">
+                            Reseña Histórica
+                        </h3>
+                        <p class="text-sm sm:text-base text-tinta-800 leading-relaxed">
+                            ${stop.historicalReview}
+                        </p>
+                    </div>
+
+                    <!-- Identidad local -->
+                    <div class="p-4 rounded-xl bg-bosque-100/70 border border-bosque-800/20 space-y-1.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-bosque-800">
+                            Identidad Local y Vida Urbana
+                        </h3>
+                        <p class="text-sm text-tinta-800 leading-relaxed">
+                            ${stop.localIdentity}
+                        </p>
+                    </div>
+
+                    <!-- Puntos de atención en el lugar -->
+                    <div class="space-y-2.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-tinta-700">
+                            Qué notar en esta parada
+                        </h3>
+                        <ul class="space-y-2">
+                            ${highlightsHTML}
+                        </ul>
+                    </div>
+
+                    <!-- Controles de avance y retroceso -->
+                    <div class="pt-4 border-t border-crema-300 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                        <button id="prev-station-btn" type="button" ${isFirst ? "disabled" : ""}
+                            class="px-4 py-3 rounded-xl border border-crema-300 bg-crema-50 hover:bg-crema-200 text-xs sm:text-sm font-bold text-tinta-800 disabled:opacity-35 disabled:cursor-not-allowed transition cursor-pointer">
+                            ← Estación anterior
+                        </button>
+
+                        <span class="text-xs font-bold text-center text-tinta-600">
+                            Tramo sugerido: ${stop.duration}
+                        </span>
+
+                        <button id="next-station-btn" type="button"
+                            class="px-6 py-3 rounded-xl bg-terracota-600 hover:bg-terracota-700 text-crema-50 text-xs sm:text-sm font-bold transition cursor-pointer">
+                            ${isLast ? "Finalizar itinerario →" : "Siguiente estación →"}
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            const prevBtn = document.getElementById("prev-station-btn");
+            if (!isFirst) {
+                prevBtn.addEventListener("click", () => {
+                    selectStop(currentStopIndex - 1);
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                });
+            }
+
+            document.getElementById("next-station-btn").addEventListener("click", () => {
+                if (!isLast) {
+                    selectStop(currentStopIndex + 1);
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                } else {
+                    openClosingView();
+                }
+            });
+        }
+
+        /**
+         * Actualiza el diagrama SVG estilo plano de metro/tranvía y resalta la estación activa.
+         */
+        function renderTransitMap(activeIndex) {
+            const pathPoints = itineraryStops
+                .slice(0, activeIndex + 1)
+                .map((s) => `${s.mapPos.x},${s.mapPos.y}`);
+            document.getElementById("transit-active-path").setAttribute("d", `M ${pathPoints.join(" L ")}`);
+
+            const layer = document.getElementById("transit-stations-layer");
+            layer.innerHTML = itineraryStops.map((stop, idx) => {
+                const { x, y, labelX, labelY, anchor } = stop.mapPos;
+                const isCurrent = idx === activeIndex;
+                const isVisited = idx < activeIndex;
+
+                const fillColor = isCurrent ? "#c85a32" : (isVisited ? "#1b4332" : "#fbf9f5");
+                const strokeColor = isCurrent ? "#18181b" : (isVisited ? "#1b4332" : "#3f3f46");
+                const numColor = (isCurrent || isVisited) ? "#fbf9f5" : "#18181b";
+                const textWeight = isCurrent ? "800" : "600";
+                const textFill = isCurrent ? "#a84623" : "#27272a";
+
+                return `
+                    <g data-map-index="${idx}" class="cursor-pointer">
+                        ${isCurrent ? `<circle cx="${x}" cy="${y}" r="16" fill="none" stroke="#c85a32" stroke-width="2" stroke-dasharray="3,2" />` : ""}
+                        <circle cx="${x}" cy="${y}" r="11" fill="${fillColor}" stroke="${strokeColor}" stroke-width="2.5" />
+                        <text x="${x}" y="${y + 4}" text-anchor="middle" fill="${numColor}" font-size="10" font-weight="800">
+                            ${stop.id}
+                        </text>
+                        <text x="${labelX}" y="${labelY}" text-anchor="${anchor}" fill="${textFill}" font-size="9.5" font-weight="${textWeight}">
+                            ${stop.time} • ${stop.shortTitle}
+                        </text>
+                    </g>
+                `;
+            }).join("");
+
+            layer.querySelectorAll("[data-map-index]").forEach((node) => {
+                node.addEventListener("click", () => {
+                    selectStop(Number(node.getAttribute("data-map-index")));
+                });
+            });
+        }
+
+        /**
+         * Actualiza la nota de traslado debajo del plano de ruta.
+         */
+        function renderTransitLegBox(stop, index) {
+            const box = document.getElementById("transit-leg-box");
+            const nextLabel = index < itineraryStops.length - 1
+                ? `Hacia ${itineraryStops[index + 1].time} (${itineraryStops[index + 1].shortTitle}):`
+                : "Tramo final del itinerario:";
+
+            box.innerHTML = `
+                <span class="block font-extrabold uppercase tracking-wider text-[11px] text-terracota-700 mb-1">
+                    ${nextLabel}
+                </span>
+                <p>${stop.legToNext}</p>
+            `;
+        }
+    </script>
+</body>
+</html>
